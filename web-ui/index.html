@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Python Mini Projects — Interactive UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Python Mini Projects — Interactive UI (JS Versions)</h1>
+    <p class="subtitle">Buttons with different styles + dynamic behavior using JavaScript</p>
+  </header>
+
+  <main>
+    <!-- Navigation -->
+    <nav class="nav">
+      <button class="btn btn-primary" data-target="calculator">Calculator</button>
+      <button class="btn btn-accent" data-target="password">Password Generator</button>
+      <button class="btn btn-ghost" data-target="todo">To-Do Manager</button>
+      <button class="btn btn-warning" data-target="guess">Number Guess</button>
+      <button class="btn btn-outline" data-target="temp">Temp Converter</button>
+    </nav>
+
+    <!-- Sections -->
+    <section id="calculator" class="panel active">
+      <h2>Smart Calculator</h2>
+      <div class="card">
+        <label>First number <input id="calc-a" type="number" /></label>
+        <label>Second number <input id="calc-b" type="number" /></label>
+
+        <div class="ops">
+          <button class="btn btn-primary small" data-op="+">Add</button>
+          <button class="btn btn-accent small" data-op="-">Subtract</button>
+          <button class="btn btn-ghost small" data-op="*">Multiply</button>
+          <button class="btn btn-warning small" data-op="/">Divide</button>
+        </div>
+
+        <p class="output" id="calc-out">Result: —</p>
+      </div>
+    </section>
+
+    <section id="password" class="panel">
+      <h2>Advanced Password Generator</h2>
+      <div class="card">
+        <label>Length <input id="pw-length" type="number" min="4" value="12" /></label>
+        <label>Strength
+          <select id="pw-strength">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+        <div class="ops">
+          <button class="btn btn-primary" id="pw-gen">Generate</button>
+          <button class="btn btn-outline" id="pw-copy">Copy</button>
+        </div>
+        <p class="output" id="pw-out">—</p>
+      </div>
+    </section>
+
+    <section id="todo" class="panel">
+      <h2>To-Do Manager (saved in localStorage)</h2>
+      <div class="card">
+        <input id="todo-input" placeholder="New task..." />
+        <div class="ops">
+          <button class="btn btn-primary" id="todo-add">Add Task</button>
+          <button class="btn btn-accent" id="todo-clear">Clear All</button>
+        </div>
+        <ul id="todo-list" class="todo-list"></ul>
+      </div>
+    </section>
+
+    <section id="guess" class="panel">
+      <h2>Number Guess Game</h2>
+      <div class="card">
+        <p>Guess a number between <strong id="guess-min">1</strong> and <strong id="guess-max">50</strong></p>
+        <input id="guess-input" type="number" />
+        <div class="ops">
+          <button class="btn btn-primary" id="guess-check">Check</button>
+          <button class="btn btn-outline" id="guess-reset">New Game</button>
+        </div>
+        <p class="output" id="guess-out">Attempts: 0 — Status: waiting</p>
+      </div>
+    </section>
+
+    <section id="temp" class="panel">
+      <h2>Temperature Converter</h2>
+      <div class="card">
+        <input id="temp-input" type="number" placeholder="Temperature" />
+        <div class="ops">
+          <button class="btn btn-primary small" data-conv="toF">Convert to °F</button>
+          <button class="btn btn-accent small" data-conv="toC">Convert to °C</button>
+        </div>
+        <p class="output" id="temp-out">Converted: —</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Front-end versions (JS) provided. Python scripts included separately for backend/CLI versions.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

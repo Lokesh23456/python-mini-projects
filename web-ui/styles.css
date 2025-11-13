@@ -1,0 +1,64 @@
+:root{
+  --bg:#0f172a; --card:#0b1220; --muted:#9ca3af;
+  --accent:#7c3aed; --primary:#06b6d4; --warn:#f59e0b;
+  --glass: rgba(255,255,255,0.03);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh;
+  background:linear-gradient(180deg,var(--bg),#071029 60%);
+  color:#e6eef6;
+  padding:28px;
+  -webkit-font-smoothing:antialiased;
+}
+header{ text-align:center; margin-bottom:18px }
+h1{ margin:.2rem 0; font-size:1.6rem; letter-spacing:.2px }
+.subtitle{ color:var(--muted); margin-top:0; font-size:.95rem }
+
+.nav{ display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:18px }
+.btn{
+  border:0; padding:10px 14px; border-radius:12px; cursor:pointer;
+  font-weight:600; transition:transform .12s ease, box-shadow .12s;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+.btn:hover{ transform:translateY(-4px) }
+
+/* Button styles */
+.btn-primary{ background:linear-gradient(135deg,var(--primary),#0891b2); color:#021;
+  color:white; }
+.btn-accent{ background:linear-gradient(135deg,var(--accent),#5b21b6); color:white; }
+.btn-ghost{ background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted); }
+.btn-warning{ background:linear-gradient(135deg,var(--warn),#f97316); color:#111; }
+.btn-outline{ background:transparent; border:1px dashed rgba(255,255,255,0.06); color:var(--muted); }
+
+main{ max-width:980px; margin:0 auto; }
+
+/* Panels */
+.panel{ display:none; margin-bottom:18px }
+.panel.active{ display:block }
+
+.card{
+  background: linear-gradient(180deg,var(--card), rgba(255,255,255,0.02));
+  padding:18px; border-radius:14px; box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+  display:grid; gap:12px;
+}
+label{ display:block; color:var(--muted); font-size:.9rem }
+input[type="number"], input[type="text"], select{
+  width:100%; padding:8px 10px; margin-top:6px; border-radius:8px;
+  background:var(--glass); border:1px solid rgba(255,255,255,0.03); color:inherit;
+}
+.ops{ display:flex; gap:8px; flex-wrap:wrap; margin-top:6px }
+.small{ padding:6px 10px; border-radius:8px; font-size:.95rem }
+
+.output{ background:rgba(255,255,255,0.02); padding:10px; border-radius:8px; color:var(--muted) }
+
+.todo-list{ list-style:none; padding-left:0; margin:0 }
+.todo-list li{
+  display:flex; justify-content:space-between; gap:8px; align-items:center;
+  padding:8px; border-radius:8px; margin-top:6px; background:rgba(255,255,255,0.02)
+}
+.todo-list li button{ border-radius:8px; padding:6px 8px; font-size:.9rem }
+
+footer{ text-align:center; margin-top:18px; color:var(--muted); font-size:.85rem }
